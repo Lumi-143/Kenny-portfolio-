@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Portfolio</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;color:#12141b;background:#fcfcfb;font:16px Arial,Helvetica,sans-serif;--blue:#244af4;--line:#dedfea}main,header,footer{width:min(87%,1220px);margin:auto}header,nav,.brand,footer,.bar,.actions,.row{display:flex;align-items:center}header,footer,.bar{justify-content:space-between}header{height:90px;border-bottom:1px solid var(--line)}a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none;background:none;border:0;padding:0}nav{gap:36px;font-size:15px}nav a:hover,footer a:hover{color:var(--blue)}.brand{font-weight:700;font-size:22px;letter-spacing:-1px;gap:13px}.mark{width:36px;height:29px;background:repeating-linear-gradient(90deg,var(--blue) 0 9px,transparent 9px 13px);transform:skew(-23deg);margin-left:6px}.pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #c9ccd7;border-radius:50px;padding:14px 23px;font-weight:500;font-size:15px}.pill:hover{background:#edf0ff}.primary,.primary:hover{color:white;background:var(--blue);border-color:var(--blue)}.primary:hover{background:#1734c9}#edit{padding:10px 17px}svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+#about{display:grid;grid-template-columns:53% 47%;align-items:center;padding:38px 0 48px;min-height:540px}.eyebrow,.category{font:600 14px 'Courier New',monospace;letter-spacing:1.5px;color:var(--blue);text-transform:uppercase}h1,h2,h3,p{margin:0}h1{font-size:clamp(64px,8.3vw,120px);line-height:.99;letter-spacing:-.083em;margin:22px 0 24px;overflow-wrap:anywhere}h1 span{color:var(--blue)}p{color:#525765;line-height:1.58}#intro{font-size:clamp(18px,1.55vw,22px);max-width:490px;letter-spacing:-.4px}.actions{margin-top:32px;gap:12px;flex-wrap:wrap}.art{position:relative;background:radial-gradient(#ced3e7 1px,transparent 1.2px) center/20px 20px;aspect-ratio:1.17;cursor:grab;touch-action:pan-y}.art:active{cursor:grabbing}canvas{width:100%;height:100%;position:absolute;inset:0}.art:before,.art:after{content:'+';position:absolute;font:22px monospace;color:#77809c}.art:before{top:-12px;left:-6px}.art:after{bottom:-12px;right:-6px}
+section{border-top:1px solid var(--line);padding:45px 0 58px}h2{font-size:clamp(36px,4vw,58px);letter-spacing:-.065em}.bar{margin-bottom:33px;gap:22px;flex-wrap:wrap}.filters{display:flex;gap:5px;flex-wrap:wrap}.filters button{padding:10px 17px;border-radius:32px;font-size:14px;color:#525765}.filters button:hover{background:#eceef6}.filters [aria-pressed=true],.filters [aria-pressed=true]:hover{background:#15171e;color:white}.row{width:100%;text-align:left;padding:26px 0;border-top:1px solid var(--line);gap:22px}.icon{width:60px;height:60px;display:grid;place-items:center;border-radius:16px;color:var(--blue);background:#e8edff;flex:none}.icon svg{width:30px;height:30px}.row:nth-child(2) .icon{background:#e6f5ec;color:#197755}.row:nth-child(3) .icon{background:#f2eaff;color:#7943bb}.row:nth-child(4) .icon{background:#ffece4;color:#c74e20}.row strong{display:block;font-size:clamp(20px,2vw,27px);letter-spacing:-.045em;margin-bottom:6px}.row small{font-size:16px;color:#626574}.category{margin-left:auto;font-size:13px;letter-spacing:.7px}.plus{font-size:27px;margin-left:18px;font-weight:300}.row:hover strong{color:var(--blue)}.detail{max-width:700px;padding:0 20px 25px 82px;font-size:18px}#contact p{margin-top:18px;font-size:20px;overflow-wrap:anywhere}#contact a{color:var(--blue);text-decoration:underline}footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#545865;font-size:14px}dialog{width:min(92%,580px);max-height:88dvh;border:0;border-radius:20px;padding:28px}dialog::backdrop{background:#10162b77}dialog h2{font-size:32px}dialog .bar{margin-bottom:14px}label{display:block;margin:20px 0 6px;font-weight:bold}input,textarea{font:inherit;width:100%;padding:11px;border:1px solid #bec3d1;border-radius:9px}textarea{min-height:96px}dialog input+input,dialog input+textarea{margin-top:7px}[hidden]{display:none!important}
+@media(max-width:800px){main,header,footer{width:90%}header{height:74px}nav{gap:16px}nav a:first-child{display:none}#about{grid-template-columns:1fr;padding:56px 0 34px}.art{margin:38px auto 0;width:min(92%,420px)}h1{font-size:clamp(50px,15vw,90px)}.category{display:none}.plus{margin-left:auto}.row{gap:14px}.icon{width:46px;height:46px;border-radius:12px}.detail{padding-left:0}.bar{margin-bottom:20px}.filters button{padding:9px 13px}.row small{font-size:14px}.actions .pill{padding:13px 17px}}
+@media(max-width:540px){nav a{display:none}.brand{font-size:20px}.filters{gap:0}.filters button{padding:9px 10px}section{padding:32px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.art,.actions,.filters,footer,.plus{display:none}#about{display:block;min-height:0;padding:10px 0}article[hidden],.detail[hidden]{display:block!important}h1{font-size:46px;margin:10px 0}h2{font-size:28px}section,.row{padding:10px 0}.detail,#intro{font-size:15px;padding-bottom:10px}article{break-inside:avoid}}
+@media screen{#items article:has(h3){padding:20px 0}} </style><noscript><style>#edit,#contact,#cta,nav a[href="#contact"],.art{display:none!important}</style></noscript></head><body>
+<header><a href="#about" class="brand"><span class="mark"></span>Portfolio</a><nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button class="pill" id="edit"><svg viewBox="0 0 24 24"><path d="M4 16L17 3l4 4-13 13-5 1zM14 6l4 4"/></svg>Edit portfolio</button></nav></header>
+<main><div id="about"><div><div class="eyebrow">Student portfolio</div><h1><b id="person">Your Name</b><span>.</span></h1><p id="intro">I’m a student who enjoys working with Raspberry Pis, writing for games, and representing my technology class at conventions.</p><div class="actions"><a class="pill primary" href="#experience">View experience</a><a class="pill" href="#contact" id="cta"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a></div></div><div class="art" aria-hidden="true"><canvas width="1200" height="1024"></canvas></div></div>
+<section id="experience"><div class="bar"><h2>Experience</h2><div class="filters"></div></div><div id="items"><article><h3>Technology Class Representative</h3><p>Education conventions · San Bernardino, CA</p><p>I represented my technology class at large education conventions, including the Orange Show in San Bernardino, California.</p></article><article><h3>Tech Club</h3><p>Member · Treasurer duties</p><p>Alongside my role as a Tech Club member, I helped with the club’s treasurer responsibilities.</p></article><article><h3>Gay-Straight Alliance</h3><p>Leading member · North Hunterdon, NJ</p><p>I took on a leadership role as a member of the Gay-Straight Alliance at North Hunterdon in New Jersey.</p></article><article><h3>Raspberry Pi</h3><p>Hands-on computing</p><p>I’ve worked with Raspberry Pi computers. I’m interested in the way a small board brings hardware and software together.</p></article><article><h3>Video Game Writing</h3><p>Contributing writer · Unreleased game</p><p>I helped write for a video game that’s still unreleased. I’m keeping the title and story details private for now.</p></article></div></section>
+<section id="contact"><h2>Get in touch</h2><p id="address"></p></section></main>
+<footer><span>Student portfolio</span><a href="#about">Back to top</a></footer>
+<dialog><form><div class="bar"><h2>Edit portfolio</h2><button type="button" id="close" aria-label="Close" style="font-size:28px">×</button></div><p>Changes stay in this browser. Download a standalone copy to keep your edits without the editor. Leave email blank to hide contact details in the download.</p><div id="fields"></div><div class="actions"><button class="pill primary">Save changes</button><button class="pill" value="export">Download index.html</button></div></form></dialog>
+<script id="content" type="application/json">
+{"name":"Your Name","bio":"I’m a student who enjoys working with Raspberry Pis, writing for games, and representing my technology class at conventions.","email":"","roles":[
+["Technology Class Representative","Education conventions · San Bernardino, CA","I represented my technology class at large education conventions, including the Orange Show in San Bernardino, California.","Leadership"],
+["Tech Club","Member · Treasurer duties","Alongside my role as a Tech Club member, I helped with the club’s treasurer responsibilities.","Leadership"],
+["Gay-Straight Alliance","Leading member · North Hunterdon, NJ","I took on a leadership role as a member of the Gay-Straight Alliance at North Hunterdon in New Jersey.","Leadership"],
+["Raspberry Pi","Hands-on computing","I’ve worked with Raspberry Pi computers. I’m interested in the way a small board brings hardware and software together.","Technology"],
+["Video Game Writing","Contributing writer · Unreleased game","I helped write for a video game that’s still unreleased. I’m keeping the title and story details private for now.","Writing"]]}
+</script>
+<script>
+const $=s=>document.querySelector(s),editor=location.protocol==='file:'?$('#edit'):null,key='student-folio-v1';
+let data=JSON.parse($('#content').textContent);
+try{if(editor&&localStorage.getItem(key))data=JSON.parse(localStorage.getItem(key))}catch{}
+const icons=['M3 4h18v12H3z M12 16v5 M7 21h10 M7 12l3-3 3 2 4-4','M20 8V5H5a2 2 0 0 0 0 4h16v11H5a2 2 0 0 1-2-2V7 M21 13h-5v3h5','M2 20v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2 M12 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M16 4q6 3 0 7 M17 14q5 0 5 6','M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3','M4 16L17 3l4 4-13 13-5 1zM14 6l4 4'];
+if(!editor){$('#edit')?.remove();$('dialog')?.remove()}
+function render(){
+document.title=data.name+' | Student Portfolio';$('#person').textContent=data.name;$('#intro').textContent=data.bio;
+$('#address').replaceChildren();let link=document.createElement(data.email?'a':'button');link.textContent=data.email||'Add a contact email';if(data.email)link.href='mailto:'+data.email;else link.onclick=()=>{editForm();$('#email').focus()};$('#address').append(link);
+for(let x of ['#contact','#cta','nav a[href="#contact"]'])$(x).hidden=!editor&&!data.email;
+$('#items').replaceChildren();$('.filters').replaceChildren();
+data.roles.forEach(([role,place,desc,cat],i)=>{
+if(!role)return;
+let a=document.createElement('article');a.dataset.cat=cat;
+a.innerHTML='<button class="row" aria-expanded="false" aria-controls="d'+i+'"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg></span><span><strong></strong><small></small></span><span class="category"></span><span class="plus" aria-hidden="true">+</span></button><p class="detail" hidden id="d'+i+'"></p>';
+['strong','small','p','.category'].forEach((sel,j)=>a.querySelector(sel).textContent=[role,place,desc,cat][j]);
+let b=a.firstChild,p=a.lastChild;b.onclick=()=>{p.hidden=!p.hidden;b.setAttribute('aria-expanded',String(!p.hidden));b.lastChild.textContent=p.hidden?'+':'−'};$('#items').append(a)
+});
+for(let filter of new Set(['All',...data.roles.filter(r=>r[0]).map(r=>r[3])])){
+let b=document.createElement('button');b.textContent=filter;b.setAttribute('aria-pressed',filter==='All');b.onclick=()=>{for(let btn of $('.filters').children)btn.setAttribute('aria-pressed',btn===b);for(let a of $('#items').children)a.hidden=filter!=='All'&&filter!==a.dataset.cat};$('.filters').append(b)}
+$('#experience').hidden=!$('#items').children.length;for(let a of document.querySelectorAll('a[href="#experience"]'))a.hidden=$('#experience').hidden
+}
+function editForm(){
+$('#fields').replaceChildren();
+function field(id,label,value,multi=false){let l=document.createElement('label'),x=document.createElement(multi?'textarea':'input');l.htmlFor=x.id=id;l.textContent=label;x.value=value;x.required=['name','bio'].includes(id);if(id==='email')x.type='email';$('#fields').append(l,x)}
+field('name','Display name',data.name);field('bio','Introduction',data.bio,true);field('email','Contact email (optional)',data.email);
+data.roles.forEach((r,i)=>{field('t'+i,r[3]+' title (clear to hide)',r[0]);field('s'+i,'Role or location',r[1]);field('p'+i,'Description',r[2],true)});
+$('dialog').showModal();$('dialog').scrollTop=0
+}
+if(editor){
+editor.onclick=editForm;$('#close').onclick=()=>$('dialog').close();
+$('form').onsubmit=e=>{e.preventDefault();let val=id=>$('#'+id).value.trim();data.name=val('name')||'Your Name';data.bio=val('bio');data.email=val('email');data.roles=data.roles.map((r,i)=>[val('t'+i),val('s'+i),val('p'+i),r[3]]);
+try{localStorage.setItem(key,JSON.stringify(data))}catch{alert('Browser storage unavailable. Download HTML to keep your changes.')}
+$('dialog').close();render();
+if(e.submitter?.value==='export'){
+let root=document.documentElement.cloneNode(true);root.querySelector('dialog').remove();root.querySelector('#edit').remove();root.querySelector('#content').textContent=JSON.stringify({...data,roles:data.roles.map(r=>r[0]?r:['','','',r[3]])}).replaceAll('<','\u003c');
+let a=document.createElement('a');a.download='index.html';a.href=URL.createObjectURL(new Blob(['<!doctype html>'+root.outerHTML],{type:'text/html'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}}
+}
+render();
+const canvas=$('canvas'),ctx=canvas.getContext('2d'),{sin,cos,PI,hypot}=Math;
+function knot(turn){
+let faces=[],rings=[],N=192,M=36;
+function center(t){return [sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-sin(3*t)]}
+for(let i=0;i<N;i++){
+let t=2*PI*i/N,[x,y,z]=center(t),[a,b,c]=center(t+.0001).map((v,k)=>v-[x,y,z][k]),l=hypot(a,b),h=hypot(a,b,c);
+let ring=[];
+for(let j=0;j<M;j++){
+let u=2*PI*j/M,d=.72*cos(u),e=.72*sin(u),X=x-b/l*d-c*a/l/h*e,Y=y+a/l*d-c*b/l/h*e,Z=z+l/h*e;
+let f=Y*cos(.42)-Z*sin(.42),g=Y*sin(.42)+Z*cos(.42);
+ring.push([600+145*(X*cos(turn)-f*sin(turn)),542+145*(X*sin(turn)+f*cos(turn)),g])
+}rings.push(ring)}
+for(let i=0;i<N;i++)for(let j=0;j<M;j++){
+let r=rings[i],s=rings[(i+1)%N],k=(j+1)%M,q=[r[j],r[k],s[k],s[j]];faces.push([q.reduce((v,p)=>v+p[2],0),q])}
+let points=rings.flat();for(let k of [0,1]){let v=points.map(p=>p[k]),offset=(k?512:600)-(Math.max(...v)+Math.min(...v))/2;for(let p of points)p[k]+=offset}ctx.clearRect(0,0,1200,1024);ctx.lineJoin='round';ctx.lineWidth=2.15;ctx.strokeStyle='#2145f8';
+for(let [depth,q] of faces.sort((a,b)=>a[0]-b[0])){
+ctx.fillStyle='hsl(229 100% '+(91+depth*3.8)+'%)';ctx.beginPath();for(let p of q)ctx.lineTo(p[0],p[1]);ctx.closePath();ctx.fill();ctx.stroke()
+}}
+let angle=.37,start; knot(angle);canvas.onpointerdown=e=>{start=e.clientX;canvas.setPointerCapture(e.pointerId)};canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId)){angle+=(e.clientX-start)*.008;start=e.clientX;knot(angle)}}
+</script></body></html>
+
